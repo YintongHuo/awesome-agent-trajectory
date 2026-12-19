@@ -352,6 +352,10 @@ This repository is under active maintenance!
    | Models an agent run as a two-layer graph with execution edges and dependency edges graded, to predict failure likelihood and localize the faulting step.
    `general-agent` `graph-representation` `dependency-tracing`
 
+5. **Intent Aligner** [[Code](https://github.com/spikezz/intent-aligner)]
+   | Extracts intent graphs from Claude Code and Codex session logs, linking tool outcomes to intents they satisfy or obstruct.
+   `coding-agent` `intent-graph` `graph-representation`
+
 ### Human-Centered Analysis, Visualization, and Explainability 
 
 > *Systems that help people inspect, understand, annotate, compare, or control agent trajectories.*
